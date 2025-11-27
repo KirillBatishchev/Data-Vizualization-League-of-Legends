@@ -1,0 +1,9 @@
+jupyter
+numpy
+pandas
+matplotlib
+scikit-learn
+plotly
+scipy>=1.10.1
+networkx>=3.1
+seaborn>=0.12.2
